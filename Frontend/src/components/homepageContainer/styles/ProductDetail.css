@@ -1,0 +1,604 @@
+/* ProductDetail.css - Clean and optimized styles */
+
+.product-detail-container {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  padding: 0 10px;
+}
+
+.product-detail-container .container {
+  max-width: none !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+/* Main Product Card */
+.product-card-container {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  overflow: hidden;
+  margin-bottom: 24px;
+  width: 100% !important;
+  height: auto !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  max-width: none !important;
+  transition: all 0.3s ease;
+}
+
+.product-card-container:hover {
+  box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  background: none;
+  padding: 0;
+  margin-bottom: 1rem;
+}
+
+.breadcrumb-item a {
+  color: #00A86B;
+  text-decoration: none;
+}
+
+.breadcrumb-item a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb-item.active {
+  color: #6c757d;
+}
+
+/* Image Gallery */
+.image-gallery {
+  position: relative;
+  padding: 10px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-image-container {
+  position: relative;
+  background: #f8f9fa;
+  border-radius: 12px;
+  flex: 1;
+  overflow: hidden;
+  margin-bottom: 12px;
+  min-height: 400px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.main-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.main-image:hover {
+  transform: scale(1.02);
+}
+
+.nav-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.95);
+  border: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.nav-arrow:hover {
+  background: white;
+  transform: translateY(-50%) scale(1.1);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+
+.nav-arrow i {
+  font-size: 1.25rem;
+  color: #212529;
+}
+
+.nav-arrow.left {
+  left: 10px;
+}
+
+.nav-arrow.right {
+  right: 10px;
+}
+
+.image-counter {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background: rgba(0,0,0,0.75);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px 0 0 0;
+  font-size: 0.875rem;
+}
+
+.image-actions {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 8px;
+  display: flex;
+  gap: 8px;
+}
+
+.image-action-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: white;
+  border: none;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-action-btn:hover {
+  background: #f8f9fa;
+}
+
+/* Thumbnails */
+.thumbnail-gallery {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.thumbnail {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 4px;
+  cursor: pointer;
+  flex-shrink: 0;
+  border: 2px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.thumbnail:hover {
+  border-color: #dee2e6;
+}
+
+.thumbnail.active {
+  border-color: #00A86B;
+}
+
+.thumbnail-more {
+  width: 80px;
+  height: 80px;
+  background: #f8f9fa;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6c757d;
+  flex-shrink: 0;
+}
+
+/* Product Info */
+.product-info-card {
+  background: white;
+  padding: 24px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  padding-bottom: 30px;
+}
+
+.product-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #212529;
+  line-height: 1.4;
+  margin-bottom: 0;
+  flex: 1;
+  padding-right: 12px;
+}
+
+.product-price-section {
+  padding: 16px 0;
+  border-top: 1px solid #e9ecef;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.product-price {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #dc3545;
+  margin-bottom: 0;
+  letter-spacing: -0.5px;
+}
+
+.location-info, .update-info {
+  display: flex;
+  align-items: center;
+  color: #6c757d;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+
+.location-info i, .update-info i {
+  margin-right: 10px;
+  font-size: 1rem;
+  color: #00A86B;
+}
+
+.update-info {
+  padding: 12px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  margin-bottom: 16px !important;
+}
+
+/* Seller Info */
+.seller-info-section {
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+  transition: all 0.3s ease;
+}
+
+.seller-info-section:hover {
+  border-color: #00A86B;
+  box-shadow: 0 4px 12px rgba(0, 168, 107, 0.1);
+}
+
+.seller-header {
+  display: flex;
+  align-items: center;
+}
+
+.seller-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00A86B 0%, #009057 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.5rem;
+  margin-right: 16px;
+  box-shadow: 0 4px 8px rgba(0, 168, 107, 0.2);
+}
+
+.seller-details {
+  flex-grow: 1;
+}
+
+.seller-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 6px 0;
+  color: #212529;
+}
+
+.seller-meta {
+  display: flex;
+  align-items: center;
+  font-size: 0.875rem;
+  color: #6c757d;
+}
+
+.seller-meta i {
+  margin-right: 6px;
+  color: #00A86B;
+}
+
+/* Action Buttons */
+.action-buttons {
+  margin-bottom: 20px;
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid #e9ecef;
+}
+
+.btn-heart {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid #6c757d;
+  background: white;
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.btn-heart:hover {
+  border-color: #dc3545;
+  color: #dc3545;
+  background: #fff5f5;
+  transform: scale(1.05);
+}
+
+.btn-heart-active {
+  background: #dc3545 !important;
+  color: white !important;
+  border-color: #dc3545 !important;
+}
+
+.btn-heart-active:hover {
+  background: #c82333 !important;
+  border-color: #c82333 !important;
+  color: white !important;
+}
+
+.chat-button {
+  background: #00A86B;
+  border: 1px solid #00A86B;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.chat-button:hover {
+  background: #009057;
+  border-color: #009057;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 168, 107, 0.3);
+}
+
+
+/* Product Details Section */
+.product-details-section {
+  margin-top: 20px;
+}
+
+/* Separate Cards */
+.description-card, .specs-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  margin-bottom: 24px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.description-card:hover, .specs-card:hover {
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+  transform: translateY(-2px);
+}
+
+.card-header-custom {
+  padding: 18px 24px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+  border-bottom: 2px solid #e9ecef;
+}
+
+.card-title {
+  font-weight: 600;
+  font-size: 1.15rem;
+  color: #212529;
+  margin: 0;
+  display: flex;
+  align-items: center;
+}
+
+.card-title i {
+  color: #00A86B;
+  font-size: 1.1rem;
+}
+
+.card-content {
+  padding: 24px;
+}
+
+.product-description p {
+  margin-bottom: 0;
+  line-height: 1.8;
+  color: #495057;
+  font-size: 0.95rem;
+  white-space: pre-wrap;
+}
+
+/* Specs List */
+.specs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.spec-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid #f1f3f5;
+  transition: all 0.2s ease;
+}
+
+.spec-item:hover {
+  background: #f8f9fa;
+  padding-left: 12px;
+  padding-right: 12px;
+  margin-left: -12px;
+  margin-right: -12px;
+  border-radius: 6px;
+}
+
+.spec-item:last-child {
+  border-bottom: none;
+}
+
+.spec-label {
+  font-weight: 600;
+  color: #495057;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  font-size: 0.95rem;
+}
+
+.spec-value {
+  color: #212529;
+  flex: 1;
+  text-align: right;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.no-content {
+  text-align: center;
+  color: #6c757d;
+  padding: 60px 20px;
+}
+
+.no-content i {
+  font-size: 3rem;
+  margin-bottom: 16px;
+  display: block;
+  color: #adb5bd;
+  opacity: 0.6;
+}
+
+.no-content p {
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Comments Section */
+.comments-section {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  padding: 32px 24px;
+  height: fit-content;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.comments-section:hover {
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.comments-icon {
+  margin-bottom: 20px;
+}
+
+.comments-icon i {
+  font-size: 3rem;
+  color: #6c757d;
+}
+
+.no-comments-text {
+  color: #6c757d;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.comment-form {
+  margin-top: 20px;
+}
+
+.comment-form .input-group {
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.comment-form .form-control {
+  border-right: none;
+  border: 1px solid #dee2e6;
+}
+
+.comment-form .form-control:focus {
+  border-color: #00A86B;
+  box-shadow: none;
+}
+
+.comment-form .btn {
+  border-left: none;
+  border: 1px solid #dee2e6;
+  background: white;
+  color: #6c757d;
+}
+
+.comment-form .btn:hover {
+  background: #f8f9fa;
+  color: #495057;
+}
+
+/* Vehicle vs Battery Card Differentiation */
+.vehicle-card {
+  border-left: 4px solid #00A86B;
+}
+
+.battery-card {
+  border-left: 4px solid #ffc107;
+}
+
+.vehicle-card .card-title {
+  color: #00A86B;
+}
+
+.battery-card .card-title {
+  color: #ffc107;
+}
+
+.badge-sm {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+}
+
+.spec-item {
+  border-bottom: 1px solid #e9ecef;
+  padding: 12px 0;
+}
+
+.spec-item:last-child {
+  border-bottom: none;
+}
+
+.spec-label {
+  font-weight: 600;
+  color: #495057;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.spec-label i {
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+.vehicle-card .spec-label i {
+  color: #00A86B;
+}
+
+.battery-card .spec-label i {
+  color: #ffc107;
+}
+

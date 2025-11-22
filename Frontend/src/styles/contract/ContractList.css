@@ -1,0 +1,324 @@
+.contract-list-container {
+  padding: 20px;
+}
+
+.contract-list-header {
+  margin-bottom: 24px;
+}
+
+.contract-list-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.contract-list-subtitle {
+  margin: 6px 0 0 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.contract-search-filter {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.search-box {
+  flex: 1;
+  min-width: 300px;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-box i {
+  position: absolute;
+  left: 12px;
+  color: #6b7280;
+  font-size: 16px;
+  pointer-events: none;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 40px 10px 40px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.1);
+}
+
+.clear-search-btn {
+  position: absolute;
+  right: 8px;
+  background: none;
+  border: none;
+  color: #6b7280;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  transition: color 0.2s;
+}
+
+.clear-search-btn:hover {
+  color: #374151;
+}
+
+.date-filter-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.date-filter-box i {
+  color: #6b7280;
+  font-size: 16px;
+}
+
+.date-filter-select {
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  color: #374151;
+  cursor: pointer;
+  outline: none;
+  min-width: 150px;
+}
+
+.date-filter-select:focus {
+  outline: none;
+}
+
+.contract-role-filter { margin-bottom: 16px; }
+.contract-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+.contract-list-categories { display: flex; gap: 10px; flex-wrap: wrap; }
+
+.category-btn { padding: 8px 14px; border: 1px solid #e5e7eb; background: #fff; border-radius: 999px; font-size: 13px; font-weight: 600; color: #374151; cursor: pointer; transition: all 0.2s; display: flex; align-items: center; gap: 8px; }
+
+.category-btn:hover { border-color: #60a5fa; color: #1d4ed8; background: #f8fafc; }
+
+.category-btn.active { background: #1d4ed8; border-color: #1d4ed8; color: #fff; }
+
+.category-count { background: rgba(255,255,255,0.8); padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; color: #111827; }
+
+.category-btn.active .category-count {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.contract-list-empty {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.empty-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+}
+
+.contract-list-empty p {
+  color: #666;
+  font-size: 16px;
+}
+
+.contract-table-wrapper {
+  overflow-x: auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  margin-top: 16px;
+}
+
+.contract-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.contract-table thead {
+  background: #f8f9fa;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.contract-table th {
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: #374151;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.contract-table tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+  transition: background-color 0.2s;
+}
+
+.contract-table tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+.contract-table td {
+  padding: 16px;
+  color: #4b5563;
+  vertical-align: middle;
+}
+
+.contract-code-cell {
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+}
+
+.product-name-cell {
+  max-width: 200px;
+}
+
+.product-name-cell span {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.price-cell {
+  font-weight: 600;
+  color: #059669;
+}
+
+.action-cell {
+  white-space: nowrap;
+}
+
+.btn-view-detail-table {
+  padding: 6px 12px;
+  background: #1d4ed8;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-view-detail-table:hover {
+  background: #1e40af;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(29, 78, 216, 0.3);
+}
+
+.btn-view-detail-table:active {
+  transform: translateY(0);
+}
+
+.btn-view-detail-table i {
+  font-size: 14px;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-badge.status-pending {
+  background: #fff7ed;
+  color: #c2410c;
+  border: 1px solid #fde68a;
+}
+
+.status-badge.status-signed {
+  background: #ecfeff;
+  color: #0e7490;
+  border: 1px solid #99f6e4;
+}
+
+.status-badge.status-completed {
+  background: #ecfdf5;
+  color: #047857;
+  border: 1px solid #86efac;
+}
+
+.status-badge.status-cancelled {
+  background: #fff1f2;
+  color: #be123c;
+  border: 1px solid #fecdd3;
+}
+
+.status-badge.status-disputed {
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fde047;
+}
+
+.status-badge.status-default {
+  background: #f3f4f6;
+  color: #374151;
+  border: 1px solid #d1d5db;
+}
+
+@media (max-width: 768px) {
+  .contract-search-filter {
+    flex-direction: column;
+  }
+  
+  .search-box {
+    min-width: 100%;
+  }
+  
+  .date-filter-box {
+    width: 100%;
+  }
+  
+  .date-filter-select {
+    flex: 1;
+  }
+  
+  .contract-table-wrapper {
+    overflow-x: scroll;
+  }
+  
+  .contract-table {
+    min-width: 800px;
+  }
+  
+  .contract-table th,
+  .contract-table td {
+    padding: 10px 8px;
+    font-size: 12px;
+  }
+  
+  .btn-view-detail-table {
+    padding: 4px 8px;
+    font-size: 11px;
+  }
+}
+
+.status-legend { display: flex; gap: 10px; flex-wrap: wrap; }
+.legend-item { font-size: 12px; padding: 4px 8px; border-radius: 999px; border: 1px solid #e5e7eb; color: #374151; display: flex; align-items: center; gap: 6px; background: #fff; }
+.legend-pending { background: #fff7ed; border-color: #fde68a; }
+.legend-signed { background: #ecfeff; border-color: #99f6e4; }
+.legend-completed { background: #ecfdf5; border-color: #86efac; }
+.legend-cancelled { background: #fff1f2; border-color: #fecdd3; }
+

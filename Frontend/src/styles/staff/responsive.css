@@ -1,0 +1,19 @@
+@media (max-width: 768px) {
+  .staff-sidebar { width: 100%; min-height: auto; position: fixed; top: 0; left: -100%; z-index: 1000; transition: left .3s ease; }
+  .staff-sidebar.open { left: 0; }
+  .staff-main-content { padding: 1rem; }
+  .staff-header { flex-direction: column; gap: 1rem; align-items: flex-start; }
+  .staff-header-actions { width: 100%; justify-content: space-between; }
+  .staff-search-input { width: 100%; max-width: 300px; }
+  .staff-stats-grid { grid-template-columns: 1fr; }
+  .staff-table { font-size: .8rem; }
+  .staff-table th, .staff-table td { padding: .5rem; }
+}
+
+
+
+
+
+
+
+

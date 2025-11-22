@@ -1,0 +1,380 @@
+/* ===========================================
+   LOGIN PAGE STYLES
+   File: src/pages/LoginPage.jsx, RegisterPage.jsx
+   =========================================== */
+
+/* Google Login Button custom style */
+.google-login-btn,
+.google-login-btn > div {
+  width: 100% !important;
+  border-radius: 8px !important;
+  margin-bottom: 0.5rem;
+  box-shadow: 0 2px 8px #2196f344;
+}
+
+/* ===========================================
+   GLOBAL STYLES
+   File: src/main.jsx, src/App.jsx
+   =========================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  overflow-x: hidden;
+}
+
+.App {
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* ===========================================
+   NAVBAR STYLES
+   File: src/components/Navbar.jsx
+   =========================================== */
+
+/* Navbar */
+.navbar.main-navbar {
+  color: #fff;
+  background: #222;
+  padding: 0.5rem 0;
+  box-shadow: 0 4px 18px 0 rgba(0, 0, 0, 0.1);
+  border-bottom: 3px solid #2196f3;
+  position: sticky;
+  top: 0;
+  border: none;
+  box-shadow: 0 4px 16px #2196f322;
+}
+
+.nav-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  font-size: 2rem;
+  font-weight: 900;
+  text-decoration: none;
+  color: #2196f3;
+  border: none;
+  outline: none;
+  gap: 0.5rem;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1.2rem;
+  background: none;
+  font-size: 1.15rem;
+  font-weight: 500;
+  border: none;
+  align-items: center;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  display: flex;
+  align-items: center;
+  height: fit-content;
+  font-weight: 600;
+  background: none;
+}
+
+.nav-links a:hover {
+  background: #2196f3;
+  color: #fff;
+  box-shadow: 0 2px 8px #2196f344;
+}
+
+/* ===========================================
+   CSS VARIABLES & THEME
+   File: Global usage across all components
+   =========================================== */
+
+/* ElectricStore Color Scheme - Recycling Green */
+:root {
+  --primary-color: #00A86B;
+  --secondary-color: #f8f9fa;
+  --text-color: #333;
+  --border-color: #e0e0e0;
+  --shadow: 0 2px 4px rgba(0,0,0,0.1);
+  --accent-color: #4CAF50;
+  --dark-green: #007A4B;
+}
+
+/* ===========================================
+   BUTTON STYLES
+   File: src/components/homepageContainer/navigation/UserActions.jsx
+   =========================================== */
+
+/* Button style */
+.btn-login {
+  background: #fff !important;
+  color: #2196f3 !important;
+  border: 2px solid #2196f3;
+  font-weight: 700;
+  border-radius: 6px;
+  padding: 0.5rem 1.2rem;
+  margin-left: 0.5rem;
+  transition: background 0.2s, color 0.2s;
+}
+.btn-login:hover {
+  background: #2196f3 !important;
+  color: #fff !important;
+}
+.btn-logout {
+  background: #222 !important;
+  color: #fff !important;
+  border: 2px solid #2196f3;
+  border-radius: 6px;
+  padding: 0.5rem 1.2rem;
+  margin-left: 0.5rem;
+  font-weight: 700;
+  transition: background 0.2s, color 0.2s;
+}
+.btn-logout:hover {
+  background: #2196f3 !important;
+  color: #fff !important;
+}
+
+/* ===========================================
+   COMMON COMPONENT STYLES
+   File: Multiple components across the app
+   =========================================== */
+
+.btn {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  color: inherit;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  font-weight: 600;
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: var(--primary-color) !important;
+  color: #fff !important;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #007A4B !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 168, 107, 0.3);
+}
+
+.btn-secondary {
+  background: #fff !important;
+  color: var(--primary-color);
+  border: 1px solid var(--primary-color);
+}
+
+.btn-secondary:hover {
+  background: var(--primary-color) !important;
+  color: #fff !important;
+  transform: translateY(-2px);
+}
+
+
+/* ===========================================
+   FORM COMPONENT STYLES
+   File: src/pages/LoginPage.jsx, RegisterPage.jsx
+   =========================================== */
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #555;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1.5px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #f8fafc;
+  color: #333 !important;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(0, 168, 107, 0.2);
+  color: #333 !important;
+}
+
+
+/* ===========================================
+   RESPONSIVE DESIGN
+   File: Global responsive styles for all components
+   =========================================== */
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .btn {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+  }
+}
+
+/* ===========================================
+   ANIMATION CLASSES
+   File: Global usage across all components
+   =========================================== */
+
+/* Animation Classes */
+.fade-in {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-up {
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===========================================
+   UTILITY CLASSES
+   File: Global usage across all components
+   =========================================== */
+
+/* Utility Classes */
+.text-center {
+  text-align: center;
+}
+
+.text-primary {
+  color: var(--primary-color);
+}
+
+.bg-primary {
+  background-color: var(--primary-color);
+}
+
+.bg-secondary {
+  background-color: var(--secondary-color);
+}
+
+.mb-1 { margin-bottom: 0.5rem; }
+.mb-2 { margin-bottom: 1rem; }
+.mb-3 { margin-bottom: 1.5rem; }
+.mb-4 { margin-bottom: 2rem; }
+
+.mt-1 { margin-top: 0.5rem; }
+.mt-2 { margin-top: 1rem; }
+.mt-3 { margin-top: 1.5rem; }
+.mt-4 { margin-top: 2rem; }
+
+.p-1 { padding: 0.5rem; }
+.p-2 { padding: 1rem; }
+.p-3 { padding: 1.5rem; }
+.p-4 { padding: 2rem; }
+
+/* ===========================================
+   LOADING COMPONENT STYLES
+   File: Global loading states
+   =========================================== */
+
+/* Loading Spinner */
+.spinner {
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid var(--primary-color);
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  animation: spin 1s linear infinite;
+  margin: 20px auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* ===========================================
+   TOAST NOTIFICATION STYLES
+   File: Global toast notifications
+   =========================================== */
+
+/* Toast Notification Overrides */
+.Toastify__toast--success {
+  background: #28a745;
+}
+
+.Toastify__toast--error {
+  background: #dc3545;
+}
+
+.Toastify__toast--warning {
+  background: #ffc107;
+  color: #333;
+}
+
+.Toastify__toast--info {
+  background: var(--primary-color);
+}

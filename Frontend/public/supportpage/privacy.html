@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chính sách bảo mật - ElectricStore</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        .header {
+            background: #2BB673;
+            padding: 15px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo-link {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+        
+        .logo {
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+        }
+        
+        .logo-text {
+            font-size: 20px;
+            font-weight: 700;
+            color: white;
+        }
+        
+        .page-title {
+            font-size: 16px;
+            color: white;
+        }
+        
+        .btn-home {
+            padding: 8px 20px;
+            background: white;
+            color: #333;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+        
+        .btn-home:hover {
+            background: #333;
+            color: white;
+        }
+        
+        /* Main Content */
+        .main-content {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 20px;
+            margin: 30px auto;
+            max-width: 1200px;
+            padding: 0 20px;
+        }
+        
+        /* Sidebar */
+        .sidebar {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            height: fit-content;
+        }
+        
+        .sidebar h3 {
+            font-size: 16px;
+            margin-bottom: 15px;
+            color: #333;
+            border-bottom: 2px solid #2BB673;
+            padding-bottom: 10px;
+        }
+        
+        .sidebar ul {
+            list-style: none;
+        }
+        
+        .sidebar li {
+            margin-bottom: 10px;
+        }
+        
+        .sidebar a {
+            color: #666;
+            text-decoration: none;
+            display: block;
+            padding: 8px 10px;
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+        
+        .sidebar a:hover {
+            background: #2BB673;
+            color: white;
+        }
+        
+        .sidebar a.active {
+            background: #2BB673;
+            color: white;
+            font-weight: 600;
+        }
+        
+        /* Content */
+        .content {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .content h1 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        .content h2 {
+            font-size: 20px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .content p {
+            margin-bottom: 15px;
+            color: #666;
+        }
+        
+        .intro-box {
+            background: #e8f5f0;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #2BB673;
+        }
+        
+        .intro-box p {
+            margin-bottom: 10px;
+        }
+        
+        .section-box {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .section-box h3 {
+            font-size: 18px;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .section-box ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .section-box li {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+            color: #666;
+        }
+        
+        .section-box li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #ffd700;
+            font-weight: bold;
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .info-card {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            border-top: 3px solid #2BB673;
+        }
+        
+        .info-card h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .info-card p {
+            color: #666;
+            margin: 0;
+        }
+        
+        .highlight-box {
+            background: #e8f5e9;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #4caf50;
+        }
+        
+        .contact-box {
+            background: #f9f9f9;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+            border: 2px solid #2BB673;
+        }
+        
+        .contact-box h2 {
+            margin-top: 0;
+        }
+        
+        /* Footer */
+        .footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+        
+        .footer a {
+            color: #2BB673;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+            
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <a href="/" class="logo-link">
+                        <img src="/logo.jpg" alt="ElectricStore" class="logo">
+                        <span class="logo-text">ElectricStore</span>
+                    </a>
+                    <span class="page-title">| Chính sách bảo mật</span>
+                </div>
+                <a href="/" class="btn-home">← Về trang chủ</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h3>Về ElectricStore</h3>
+            <ul>
+                <li><a href="/supportpage/about.html">Giới thiệu</a></li>
+                <li><a href="/supportpage/terms.html">Quy chế hoạt động sàn</a></li>
+                <li><a href="/supportpage/dispute.html">Giải quyết tranh chấp</a></li>
+                <li><a href="/supportpage/careers.html">Tuyển dụng</a></li>
+                <li><a href="/supportpage/media.html">Truyền thông</a></li>
+                <li><a href="/supportpage/blog.html">Blog</a></li>
+            </ul>
+            
+            <h3 style="margin-top: 30px;">Hỗ trợ khách hàng</h3>
+            <ul>
+                <li><a href="/supportpage/help.html">Trung tâm trợ giúp</a></li>
+                <li><a href="/supportpage/safety.html">An toàn mua bán</a></li>
+                <li><a href="/supportpage/contact.html">Liên hệ hỗ trợ</a></li>
+            </ul>
+            
+            <h3 style="margin-top: 30px;">Chính sách</h3>
+            <ul>
+                <li><a href="/supportpage/privacy.html" class="active">Chính sách bảo mật</a></li>
+            </ul>
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+            <h1>Chính sách bảo mật của ElectricStore</h1>
+            
+            <div class="intro-box">
+                <p>
+                    <strong>ElectricStore</strong> cam kết bảo vệ thông tin cá nhân của người dùng. 
+                    Chính sách này mô tả cách chúng tôi thu thập, sử dụng, và bảo vệ thông tin của bạn.
+                </p>
+                <p>
+                    Bằng việc sử dụng dịch vụ của chúng tôi, bạn đồng ý với các điều khoản 
+                    trong chính sách này.
+                </p>
+                <p>
+                    <em>Cập nhật lần cuối: Tháng 10, 2024</em>
+                </p>
+            </div>
+
+            <h2>1. Thu thập thông tin</h2>
+            
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>📋 Thông tin tài khoản</h3>
+                    <p>
+                        Họ tên, email, số điện thoại, địa chỉ, 
+                        ảnh đại diện và thông tin đăng nhập
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h3>💻 Dữ liệu sử dụng</h3>
+                    <p>
+                        Địa chỉ IP, trình duyệt, thời gian truy cập, 
+                        lịch sử tìm kiếm và giao dịch
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h3>📍 Dữ liệu vị trí</h3>
+                    <p>
+                        Vị trí GPS (khi được cấp quyền) để 
+                        cải thiện dịch vụ giao hàng
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h3>💬 Lịch sử giao tiếp</h3>
+                    <p>
+                        Tin nhắn, đánh giá, phản hồi và 
+                        tương tác trên nền tảng
+                    </p>
+                </div>
+            </div>
+
+            <h2>2. Sử dụng thông tin</h2>
+            
+            <div class="section-box">
+                <h3>Chúng tôi sử dụng thông tin của bạn để:</h3>
+                <ul>
+                    <li>Xác thực và bảo vệ tài khoản của bạn</li>
+                    <li>Xử lý giao dịch mua bán</li>
+                    <li>Cải thiện chất lượng dịch vụ</li>
+                    <li>Gửi thông báo quan trọng về đơn hàng</li>
+                    <li>Phân tích hành vi người dùng</li>
+                    <li>Ngăn chặn gian lận và lạm dụng</li>
+                    <li>Tuân thủ các quy định pháp luật</li>
+                </ul>
+            </div>
+
+            <h2>3. Bảo vệ thông tin</h2>
+            
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>🔒 Mã hóa dữ liệu</h3>
+                    <p>
+                        Sử dụng SSL/TLS để mã hóa dữ liệu 
+                        truyền tải giữa bạn và máy chủ
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h3>🛡️ Tường lửa bảo mật</h3>
+                    <p>
+                        Hệ thống tường lửa tiên tiến bảo vệ 
+                        khỏi truy cập trái phép
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h3>👁️ Giám sát 24/7</h3>
+                    <p>
+                        Giám sát hệ thống liên tục để phát hiện 
+                        và ngăn chặn mối đe dọa
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h3>🔐 Kiểm soát truy cập</h3>
+                    <p>
+                        Chỉ nhân viên có thẩm quyền mới được 
+                        truy cập dữ liệu cá nhân
+                    </p>
+                </div>
+            </div>
+
+            <h2>4. Quyền của bạn</h2>
+            
+            <div class="highlight-box">
+                <h3>Bạn có quyền:</h3>
+                <p>
+                    ✓ <strong>Truy cập:</strong> Xem thông tin cá nhân của bạn<br>
+                    ✓ <strong>Chỉnh sửa:</strong> Cập nhật thông tin không chính xác<br>
+                    ✓ <strong>Xóa:</strong> Yêu cầu xóa tài khoản và dữ liệu<br>
+                    ✓ <strong>Từ chối:</strong> Không nhận email marketing<br>
+                    ✓ <strong>Khiếu nại:</strong> Về việc xử lý dữ liệu cá nhân
+                </p>
+            </div>
+
+            <h2>5. Chia sẻ thông tin</h2>
+            
+            <div class="section-box">
+                <p>
+                    Chúng tôi <strong>KHÔNG</strong> bán thông tin cá nhân của bạn. 
+                    Thông tin chỉ được chia sẻ trong các trường hợp:
+                </p>
+                <ul>
+                    <li>Với bên bán/mua khi có giao dịch</li>
+                    <li>Với đối tác vận chuyển để giao hàng</li>
+                    <li>Với cơ quan nhà nước khi có yêu cầu pháp lý</li>
+                    <li>Với nhà cung cấp dịch vụ thanh toán</li>
+                </ul>
+            </div>
+
+            <h2>6. Cookie và công nghệ theo dõi</h2>
+            
+            <p>
+                Chúng tôi sử dụng cookie và công nghệ tương tự để cải thiện trải nghiệm người dùng, 
+                phân tích lưu lượng truy cập và cá nhân hóa nội dung. Bạn có thể tắt cookie trong 
+                trình duyệt nhưng một số tính năng có thể bị ảnh hưởng.
+            </p>
+
+            <h2>7. Bảo mật trẻ em</h2>
+            
+            <p>
+                Dịch vụ của chúng tôi không dành cho người dưới 16 tuổi. Chúng tôi không cố ý 
+                thu thập thông tin từ trẻ em. Nếu bạn phát hiện điều này, vui lòng liên hệ ngay.
+            </p>
+
+            <h2>8. Cập nhật chính sách</h2>
+            
+            <p>
+                Chúng tôi có thể cập nhật chính sách này theo thời gian. Những thay đổi quan trọng 
+                sẽ được thông báo qua email hoặc trên website. Việc tiếp tục sử dụng dịch vụ sau 
+                khi có thay đổi đồng nghĩa với việc bạn chấp nhận chính sách mới.
+            </p>
+
+            <div class="contact-box">
+                <h2>Liên hệ với chúng tôi</h2>
+                <p>
+                    Nếu bạn có câu hỏi về chính sách bảo mật này, vui lòng liên hệ:
+                </p>
+                <p>
+                    <strong>📧 Email:</strong> privacy@electricstore.com<br>
+                    <strong>📞 Hotline:</strong> 1900 1234<br>
+                    <strong>📍 Địa chỉ:</strong> Tầng 6, Tòa nhà Center, Số 1 Lưu Hữu Phước, Đông Hòa, Dĩ An, Bình Dương
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>&copy; 2024 ElectricStore. All rights reserved.</p>
+    </div>
+</body>
+</html>

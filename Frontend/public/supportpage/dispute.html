@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giải quyết tranh chấp - ElectricStore</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .header {
+            background: #2BB673;
+            padding: 15px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo-link {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+        
+        .logo {
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+        }
+        
+        .logo-text {
+            font-size: 20px;
+            font-weight: 700;
+            color: white;
+        }
+        
+        .page-title {
+            font-size: 16px;
+            color: white;
+        }
+        
+        .btn-home {
+            padding: 8px 20px;
+            background: white;
+            color: #333;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+        
+        .btn-home:hover {
+            background: #333;
+            color: white;
+        }
+        
+        .main-content {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 20px;
+            margin: 30px auto;
+            max-width: 1200px;
+            padding: 0 20px;
+        }
+        
+        .sidebar {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            height: fit-content;
+        }
+        
+        .sidebar h3 {
+            font-size: 16px;
+            margin-bottom: 15px;
+            color: #333;
+            border-bottom: 2px solid #2BB673;
+            padding-bottom: 10px;
+        }
+        
+        .sidebar ul {
+            list-style: none;
+        }
+        
+        .sidebar li {
+            margin-bottom: 10px;
+        }
+        
+        .sidebar a {
+            color: #666;
+            text-decoration: none;
+            display: block;
+            padding: 8px 10px;
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+        
+        .sidebar a:hover {
+            background: #2BB673;
+            color: white;
+        }
+        
+        .sidebar a.active {
+            background: #2BB673;
+            color: white;
+            font-weight: 600;
+        }
+        
+        .content {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .content h1 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        .content h2 {
+            font-size: 20px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .content p {
+            margin-bottom: 15px;
+            color: #666;
+        }
+        
+        .info-box {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #2BB673;
+        }
+        
+        .warning-box {
+            background: #fff3cd;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #ffc107;
+        }
+        
+        .step-box {
+            background: #e8f5f0;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+        
+        .step-box h3 {
+            color: #2BB673;
+            margin-bottom: 10px;
+        }
+        
+        .footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+        
+        .footer a {
+            color: #2BB673;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        
+        @media (max-width: 768px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <a href="/" class="logo-link">
+                        <img src="/logo.jpg" alt="ElectricStore" class="logo">
+                        <span class="logo-text">ElectricStore</span>
+                    </a>
+                    <span class="page-title">| Giải quyết tranh chấp</span>
+                </div>
+                <a href="/" class="btn-home">← Về trang chủ</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="sidebar">
+            <h3>Về ElectricStore</h3>
+            <ul>
+                <li><a href="/supportpage/about.html">Giới thiệu</a></li>
+                <li><a href="/supportpage/terms.html">Quy chế hoạt động sàn</a></li>
+                <li><a href="/supportpage/dispute.html" class="active">Giải quyết tranh chấp</a></li>
+                <li><a href="/supportpage/careers.html">Tuyển dụng</a></li>
+                <li><a href="/supportpage/media.html">Truyền thông</a></li>
+                <li><a href="/supportpage/blog.html">Blog</a></li>
+            </ul>
+            
+            <h3 style="margin-top: 30px;">Hỗ trợ khách hàng</h3>
+            <ul>
+                <li><a href="/supportpage/help.html">Trung tâm trợ giúp</a></li>
+                <li><a href="/supportpage/safety.html">An toàn mua bán</a></li>
+                <li><a href="/supportpage/contact.html">Liên hệ hỗ trợ</a></li>
+            </ul>
+            
+            <h3 style="margin-top: 30px;">Chính sách</h3>
+            <ul>
+                <li><a href="/supportpage/privacy.html">Chính sách bảo mật</a></li>
+            </ul>
+        </div>
+
+        <div class="content">
+            <h1>Chính sách giải quyết tranh chấp</h1>
+            
+            <p>
+                ElectricStore cam kết hỗ trợ giải quyết mọi tranh chấp giữa người mua và người bán 
+                một cách công bằng, minh bạch và nhanh chóng.
+            </p>
+
+            <h2>1. Các loại tranh chấp phổ biến</h2>
+            <div class="info-box">
+                <p>
+                    • <strong>Sản phẩm không đúng mô tả:</strong> Hàng nhận khác với hình ảnh/mô tả<br>
+                    • <strong>Sản phẩm lỗi:</strong> Hàng bị hư hỏng, không hoạt động<br>
+                    • <strong>Không nhận được hàng:</strong> Người bán không giao hàng sau thanh toán<br>
+                    • <strong>Người mua không thanh toán:</strong> Đã nhận hàng nhưng không trả tiền<br>
+                    • <strong>Vấn đề hoàn tiền:</strong> Tranh chấp về chính sách đổi trả
+                </p>
+            </div>
+
+            <h2>2. Quy trình giải quyết tranh chấp</h2>
+
+            <div class="step-box">
+                <h3>Bước 1: Thương lượng trực tiếp</h3>
+                <p>
+                    Hai bên liên hệ và trao đổi để tìm ra giải pháp chung. 
+                    Thời gian: 3-5 ngày làm việc.
+                </p>
+            </div>
+
+            <div class="step-box">
+                <h3>Bước 2: Yêu cầu hỗ trợ từ ElectricStore</h3>
+                <p>
+                    Nếu không thỏa thuận được, liên hệ bộ phận CSKH để được hỗ trợ. 
+                    Cung cấp đầy đủ bằng chứng: ảnh, video, tin nhắn.
+                </p>
+            </div>
+
+            <div class="step-box">
+                <h3>Bước 3: ElectricStore xử lý và ra quyết định</h3>
+                <p>
+                    Đội ngũ của chúng tôi sẽ xem xét và đưa ra phương án giải quyết công bằng 
+                    trong vòng 7-10 ngày làm việc.
+                </p>
+            </div>
+
+            <h2>3. Bằng chứng cần thiết</h2>
+            <div class="info-box">
+                <p>Để xử lý nhanh chóng, vui lòng cung cấp:</p>
+                <p>
+                    ✓ Ảnh/video sản phẩm thực tế<br>
+                    ✓ Ảnh chụp màn hình cuộc trò chuyện<br>
+                    ✓ Hóa đơn, biên nhận thanh toán<br>
+                    ✓ Mã vận đơn (nếu có)<br>
+                    ✓ Bất kỳ bằng chứng nào liên quan
+                </p>
+            </div>
+
+            <h2>4. Thời hạn khiếu nại</h2>
+            <div class="warning-box">
+                <p>
+                    <strong>Lưu ý quan trọng:</strong><br>
+                    • Khiếu nại phải được gửi trong vòng <strong>7 ngày</strong> kể từ khi nhận hàng<br>
+                    • Sau thời hạn này, ElectricStore sẽ không chịu trách nhiệm xử lý<br>
+                    • Đối với sản phẩm điện tử: 3 ngày đầu kiểm tra kỹ
+                </p>
+            </div>
+
+            <h2>5. Chính sách hoàn tiền</h2>
+            <p>
+                ElectricStore sẽ hỗ trợ hoàn tiền trong các trường hợp:
+            </p>
+            <div class="info-box">
+                <p>
+                    ✓ Người bán giao hàng giả/hàng lỗi và không giải quyết<br>
+                    ✓ Không nhận được hàng sau 30 ngày<br>
+                    ✓ Sản phẩm không đúng mô tả nghiêm trọng<br>
+                    ✓ Người bán vi phạm quy chế nghiêm trọng
+                </p>
+                <p>
+                    <strong>Thời gian hoàn tiền:</strong> 5-7 ngày làm việc sau khi có quyết định
+                </p>
+            </div>
+
+            <h2>6. Xử lý vi phạm</h2>
+            <p>
+                Tùy mức độ vi phạm, ElectricStore có thể:
+            </p>
+            <p>
+                • <strong>Cảnh cáo:</strong> Vi phạm lần đầu, mức độ nhẹ<br>
+                • <strong>Khóa tính năng:</strong> Tạm khóa đăng tin/mua hàng 7-30 ngày<br>
+                • <strong>Khóa vĩnh viễn:</strong> Vi phạm nghiêm trọng hoặc tái phạm<br>
+                • <strong>Chuyển cơ quan chức năng:</strong> Trường hợp lừa đảo
+            </p>
+
+            <div class="info-box">
+                <h2>Liên hệ hỗ trợ tranh chấp</h2>
+                <p>
+                    <strong>📧 Email:</strong> dispute@electricstore.com<br>
+                    <strong>📞 Hotline:</strong> 1900 1234 (Thứ 2-7: 8h-20h)<br>
+                    <strong>💬 Chat:</strong> Trực tuyến trên website
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2024 ElectricStore. All rights reserved.</p>
+    </div>
+</body>
+</html>
+
